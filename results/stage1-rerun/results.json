@@ -1,0 +1,1009 @@
+{
+ "prereg": "PREREG.md",
+ "run_utc": "2026-12-18T04:08:24+00:00",
+ "sources": {
+  "VIX1D": {
+   "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX1D_History.csv",
+   "sha256": "96f059cf1a75df6a20fc96f8390ccab4483bbbcfb8ed28ce1e8a2b313bbaec61",
+   "first": "2022-05-13",
+   "last": "2026-12-17",
+   "days": 1154
+  },
+  "VIX9D": {
+   "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv",
+   "sha256": "c6d617a2f8c6419b9097840cc712a70fed04e74b9c93992488bbad7860f20e2d",
+   "first": "2011-01-04",
+   "last": "2026-12-17",
+   "days": 4013
+  },
+  "VIX": {
+   "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+   "sha256": "b26d29df34e815becf4af0c5f76b59673a90dbffe0f8c8f0afb148dd0cbfc482",
+   "first": "1990-01-02",
+   "last": "2026-12-17",
+   "days": 9340
+  },
+  "VIX3M": {
+   "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
+   "sha256": "01f0f3ca5c63703bf1c194e6d2712e70d82f47f9672fa0f635b57639a57b1514",
+   "first": "2009-09-18",
+   "last": "2026-12-17",
+   "days": 4339
+  },
+  "VIX6M": {
+   "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX6M_History.csv",
+   "sha256": "d9e621ed565d5a07d8de23558ebf8e310b1f0483a8838ac453a73abaf42e3a01",
+   "first": "2008-01-02",
+   "last": "2026-12-17",
+   "days": 4771
+  },
+  "VIX1Y": {
+   "url": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX1Y_History.csv",
+   "sha256": "7ac7c5b86876e25ababca44410e07c5a099bb4708e2808b78aeced1dc144bc78",
+   "first": "2007-01-03",
+   "last": "2026-12-17",
+   "days": 5016
+  }
+ },
+ "samples": {
+  "A_daily": {
+   "id": "A_daily",
+   "names": [
+    "VIX1D",
+    "VIX9D",
+    "VIX",
+    "VIX3M",
+    "VIX6M",
+    "VIX1Y"
+   ],
+   "tenors_days": [
+    1.0,
+    9.0,
+    30.0,
+    93.0,
+    184.0,
+    365.0
+   ],
+   "step_days": 1,
+   "pairs": 899,
+   "first_day": "2022-05-16",
+   "last_day": "2026-12-17",
+   "per_tenor": [
+    {
+     "index": "VIX1D",
+     "tenor_days": 1.0,
+     "robust_sd": 0.2004693571050437,
+     "sd": 0.24391016261727097,
+     "share_zero": 0.0011123470522803114,
+     "lag1_autocorr": -0.3530085692149196,
+     "rough_fit_sd": 0.18652854090737572,
+     "long_fit_sd": 0.1851467329348307,
+     "tspl_fit_sd": 0.18652854090737572,
+     "exp_fit_sd": 0.1172543721686919,
+     "rough_lag1_model": -0.25783384823690103,
+     "long_lag1_model": -0.25783384823690103
+    },
+    {
+     "index": "VIX9D",
+     "tenor_days": 9.0,
+     "robust_sd": 0.08190928700764882,
+     "sd": 0.1165347009819019,
+     "share_zero": 0.0055617352614015575,
+     "lag1_autocorr": -0.12574647218873394,
+     "rough_fit_sd": 0.08545134244369748,
+     "long_fit_sd": 0.08481831681834823,
+     "tspl_fit_sd": 0.08545134244369748,
+     "exp_fit_sd": 0.10436552706439092,
+     "rough_lag1_model": -0.12691610001499637,
+     "long_lag1_model": -0.12691610001499637
+    },
+    {
+     "index": "VIX",
+     "tenor_days": 30.0,
+     "robust_sd": 0.05117390718304257,
+     "sd": 0.07605239386701138,
+     "share_zero": 0.004449388209121246,
+     "lag1_autocorr": -0.09250288761900877,
+     "rough_fit_sd": 0.0512512650036452,
+     "long_fit_sd": 0.050871594384658145,
+     "tspl_fit_sd": 0.0512512650036452,
+     "exp_fit_sd": 0.07862025698487353,
+     "rough_lag1_model": -0.07716882107404294,
+     "long_lag1_model": -0.07716882107404294
+    },
+    {
+     "index": "VIX3M",
+     "tenor_days": 93.0,
+     "robust_sd": 0.03228436758281545,
+     "sd": 0.04791034702280957,
+     "share_zero": 0.010011123470522803,
+     "lag1_autocorr": -0.09244876017484603,
+     "rough_fit_sd": 0.030749397863586003,
+     "long_fit_sd": 0.03052160557554167,
+     "tspl_fit_sd": 0.030749397863586003,
+     "exp_fit_sd": 0.04019705295131116,
+     "rough_lag1_model": -0.046719884732443984,
+     "long_lag1_model": -0.046719884732443984
+    },
+    {
+     "index": "VIX6M",
+     "tenor_days": 184.0,
+     "robust_sd": 0.022275144693265542,
+     "sd": 0.03405609035795015,
+     "share_zero": 0.0055617352614015575,
+     "lag1_autocorr": -0.10661345607276011,
+     "rough_fit_sd": 0.022389296018179284,
+     "long_fit_sd": 0.022223435568153285,
+     "tspl_fit_sd": 0.022389296018179284,
+     "exp_fit_sd": 0.02157679521851462,
+     "rough_lag1_model": -0.034151585145083305,
+     "long_lag1_model": -0.034151585145083305
+    },
+    {
+     "index": "VIX1Y",
+     "tenor_days": 365.0,
+     "robust_sd": 0.01508182432752435,
+     "sd": 0.02379696394785007,
+     "share_zero": 0.01668520578420467,
+     "lag1_autocorr": -0.1815452168800556,
+     "rough_fit_sd": 0.016205057969098047,
+     "long_fit_sd": 0.016085010505110367,
+     "tspl_fit_sd": 0.016205057969098047,
+     "exp_fit_sd": 0.010921811738305622,
+     "rough_lag1_model": -0.02477843030714395,
+     "long_lag1_model": -0.02477843030714395
+    }
+   ],
+   "local_slopes": [
+    {
+     "from": "VIX1D",
+     "to": "VIX9D",
+     "empirical": -0.4073543655927637,
+     "rough_long_fit": -0.3552832742096097
+    },
+    {
+     "from": "VIX9D",
+     "to": "VIX",
+     "empirical": -0.39069204919404904,
+     "rough_long_fit": -0.4245999720032935
+    },
+    {
+     "from": "VIX",
+     "to": "VIX3M",
+     "empirical": -0.40714670303534095,
+     "rough_long_fit": -0.4515369762301061
+    },
+    {
+     "from": "VIX3M",
+     "to": "VIX6M",
+     "empirical": -0.5438838407644346,
+     "rough_long_fit": -0.46500155509380675
+    },
+    {
+     "from": "VIX6M",
+     "to": "VIX1Y",
+     "empirical": -0.5693474488332422,
+     "rough_long_fit": -0.4719382464620408
+    }
+   ],
+   "fit": {
+    "rough_H": 0.01,
+    "rough_level": -1.8738228704720088,
+    "rough_sse": 0.014548675066583479,
+    "tspl_H": 0.01,
+    "tspl_eps": 0.0,
+    "tspl_level": -1.8738228704720088,
+    "tspl_sse": 0.014548675066583479,
+    "exp_kappa": 0.029853826189179603,
+    "exp_level": -2.1210749161937996,
+    "exp_sse": 0.683943115540263,
+    "long_H": 0.01,
+    "long_level": -1.8812584705038407,
+    "long_sse": 0.0073401779491329405
+   },
+   "log_ratio_observed_over_rough_extrapolation": {
+    "1": 0.07951274097338876,
+    "9": -0.03489914078239742
+   },
+   "bootstrap": {
+    "long_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.01
+    },
+    "rough_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.02
+    },
+    "tspl_eps": {
+     "p05": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "sse_exp_minus_rough": {
+     "p05": 0.5332371029636521,
+     "p50": 0.6644510811988467,
+     "p95": 0.7856725789312262
+    },
+    "log_ratio_1d": {
+     "p05": -0.04385100822994004,
+     "p50": 0.09543482651253463,
+     "p95": 0.21622979140303963
+    },
+    "log_ratio_9d": {
+     "p05": -0.10685028588595494,
+     "p50": -0.027093234050240556,
+     "p95": 0.061360064099891316
+    },
+    "share_tspl_eps_positive": 0.003,
+    "reps": 1000,
+    "block": 20
+   }
+  },
+  "A_daily_noFOMC": {
+   "id": "A_daily_noFOMC",
+   "names": [
+    "VIX1D",
+    "VIX9D",
+    "VIX",
+    "VIX3M",
+    "VIX6M",
+    "VIX1Y"
+   ],
+   "tenors_days": [
+    1.0,
+    9.0,
+    30.0,
+    93.0,
+    184.0,
+    365.0
+   ],
+   "step_days": 1,
+   "pairs": 789,
+   "first_day": "2022-05-16",
+   "last_day": "2026-12-17",
+   "per_tenor": [
+    {
+     "index": "VIX1D",
+     "tenor_days": 1.0,
+     "robust_sd": 0.18587421115727365,
+     "sd": 0.23227895498369602,
+     "share_zero": 0.0012674271229404308,
+     "lag1_autocorr": -0.37165166117036225,
+     "rough_fit_sd": 0.17786607026860882,
+     "long_fit_sd": 0.1776753195950804,
+     "tspl_fit_sd": 0.17786607026860882,
+     "exp_fit_sd": 0.11180902556791246,
+     "rough_lag1_model": -0.25783384823690103,
+     "long_lag1_model": -0.25783384823690103
+    },
+    {
+     "index": "VIX9D",
+     "tenor_days": 9.0,
+     "robust_sd": 0.07830774123501752,
+     "sd": 0.11058403400865059,
+     "share_zero": 0.005069708491761723,
+     "lag1_autocorr": -0.1342338925304867,
+     "rough_fit_sd": 0.08148294306974152,
+     "long_fit_sd": 0.08139555750908817,
+     "tspl_fit_sd": 0.08148294306974152,
+     "exp_fit_sd": 0.09951874431738152,
+     "rough_lag1_model": -0.12691610001499637,
+     "long_lag1_model": -0.12691610001499637
+    },
+    {
+     "index": "VIX",
+     "tenor_days": 30.0,
+     "robust_sd": 0.04902807194751678,
+     "sd": 0.07390173019107885,
+     "share_zero": 0.0038022813688212928,
+     "lag1_autocorr": -0.10508826386074197,
+     "rough_fit_sd": 0.04887113284727885,
+     "long_fit_sd": 0.048818721493653974,
+     "tspl_fit_sd": 0.04887113284727885,
+     "exp_fit_sd": 0.07496909633980124,
+     "rough_lag1_model": -0.07716882107404294,
+     "long_lag1_model": -0.07716882107404294
+    },
+    {
+     "index": "VIX3M",
+     "tenor_days": 93.0,
+     "robust_sd": 0.03060290293294299,
+     "sd": 0.04720556010278308,
+     "share_zero": 0.010139416983523447,
+     "lag1_autocorr": -0.11472258392589552,
+     "rough_fit_sd": 0.029321381781664557,
+     "long_fit_sd": 0.02928993636143804,
+     "tspl_fit_sd": 0.029321381781664557,
+     "exp_fit_sd": 0.038330283451792076,
+     "rough_lag1_model": -0.046719884732443984,
+     "long_lag1_model": -0.046719884732443984
+    },
+    {
+     "index": "VIX6M",
+     "tenor_days": 184.0,
+     "robust_sd": 0.02126263851584517,
+     "sd": 0.03385796921094352,
+     "share_zero": 0.0038022813688212928,
+     "lag1_autocorr": -0.12688593813928503,
+     "rough_fit_sd": 0.021349526884529943,
+     "long_fit_sd": 0.02132663079970282,
+     "tspl_fit_sd": 0.021349526884529943,
+     "exp_fit_sd": 0.02057475899312067,
+     "rough_lag1_model": -0.034151585145083305,
+     "long_lag1_model": -0.034151585145083305
+    },
+    {
+     "index": "VIX1Y",
+     "tenor_days": 365.0,
+     "robust_sd": 0.014754852967923652,
+     "sd": 0.023604016181566014,
+     "share_zero": 0.015209125475285171,
+     "lag1_autocorr": -0.2003556094049822,
+     "rough_fit_sd": 0.015452487675168955,
+     "long_fit_sd": 0.015435915810578498,
+     "tspl_fit_sd": 0.015452487675168955,
+     "exp_fit_sd": 0.010414597812517228,
+     "rough_lag1_model": -0.02477843030714395,
+     "long_lag1_model": -0.02477843030714395
+    }
+   ],
+   "local_slopes": [
+    {
+     "from": "VIX1D",
+     "to": "VIX9D",
+     "empirical": -0.39341617843172033,
+     "rough_long_fit": -0.3552832742096097
+    },
+    {
+     "from": "VIX9D",
+     "to": "VIX",
+     "empirical": -0.38892359679470934,
+     "rough_long_fit": -0.4245999720032935
+    },
+    {
+     "from": "VIX",
+     "to": "VIX3M",
+     "empirical": -0.4165611453441961,
+     "rough_long_fit": -0.4515369762301061
+    },
+    {
+     "from": "VIX3M",
+     "to": "VIX6M",
+     "empirical": -0.5336714729319848,
+     "rough_long_fit": -0.46500155509380675
+    },
+    {
+     "from": "VIX6M",
+     "to": "VIX1Y",
+     "empirical": -0.5334305324012506,
+     "rough_long_fit": -0.4719382464620408
+    }
+   ],
+   "fit": {
+    "rough_H": 0.01,
+    "rough_level": -1.92137627933808,
+    "rough_sse": 0.007510412168897019,
+    "tspl_H": 0.01,
+    "tspl_eps": 0.0,
+    "tspl_level": -1.92137627933808,
+    "tspl_sse": 0.007510412168897019,
+    "exp_kappa": 0.029853826189179603,
+    "exp_level": -2.16862832505987,
+    "exp_sse": 0.6692870350210995,
+    "long_H": 0.01,
+    "long_level": -1.9224492947296408,
+    "long_sse": 0.003986502478600036
+   },
+   "log_ratio_observed_over_rough_extrapolation": {
+    "1": 0.045112323355697675,
+    "9": -0.03867423100633183
+   },
+   "bootstrap": {
+    "long_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.02
+    },
+    "rough_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.03
+    },
+    "tspl_eps": {
+     "p05": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "sse_exp_minus_rough": {
+     "p05": 0.5396688695377504,
+     "p50": 0.6619847347175993,
+     "p95": 0.7933419909645665
+    },
+    "log_ratio_1d": {
+     "p05": -0.06280538971205407,
+     "p50": 0.06607193578706991,
+     "p95": 0.2099719872583133
+    },
+    "log_ratio_9d": {
+     "p05": -0.11197300605530712,
+     "p50": -0.022458350914195457,
+     "p95": 0.08052618501170064
+    },
+    "share_tspl_eps_positive": 0.006,
+    "reps": 1000,
+    "block": 20
+   }
+  },
+  "A_weekly": {
+   "id": "A_weekly",
+   "names": [
+    "VIX1D",
+    "VIX9D",
+    "VIX",
+    "VIX3M",
+    "VIX6M",
+    "VIX1Y"
+   ],
+   "tenors_days": [
+    1.0,
+    9.0,
+    30.0,
+    93.0,
+    184.0,
+    365.0
+   ],
+   "step_days": 7,
+   "pairs": 1107,
+   "first_day": "2022-05-13",
+   "last_day": "2026-12-17",
+   "per_tenor": [
+    {
+     "index": "VIX1D",
+     "tenor_days": 1.0,
+     "robust_sd": 0.2880380449762573,
+     "sd": 0.3320667209800803,
+     "share_zero": 0.0,
+     "lag1_autocorr": -0.3656497093347569,
+     "rough_fit_sd": 0.2749869262477913,
+     "long_fit_sd": 0.2647627135705474,
+     "tspl_fit_sd": 0.2749869262477913,
+     "exp_fit_sd": 0.2019723908886248,
+     "rough_lag1_model": -0.35506664632502094,
+     "long_lag1_model": -0.35506664632502094
+    },
+    {
+     "index": "VIX9D",
+     "tenor_days": 9.0,
+     "robust_sd": 0.17760217080830673,
+     "sd": 0.212759993396763,
+     "share_zero": 0.0,
+     "lag1_autocorr": -0.25843440499582887,
+     "rough_fit_sd": 0.15986934132581923,
+     "long_fit_sd": 0.15392528366246264,
+     "tspl_fit_sd": 0.15986934132581923,
+     "exp_fit_sd": 0.1849808333276059,
+     "rough_lag1_model": -0.24222297878700647,
+     "long_lag1_model": -0.24222297878700647
+    },
+    {
+     "index": "VIX",
+     "tenor_days": 30.0,
+     "robust_sd": 0.1081612843062807,
+     "sd": 0.1475741244504659,
+     "share_zero": 0.0009033423667570009,
+     "lag1_autocorr": -0.25205566669229545,
+     "rough_fit_sd": 0.10564032824888672,
+     "long_fit_sd": 0.10171254448822459,
+     "tspl_fit_sd": 0.10564032824888672,
+     "exp_fit_sd": 0.14874299301252222,
+     "rough_lag1_model": -0.1672916224484195,
+     "long_lag1_model": -0.1672916224484195
+    },
+    {
+     "index": "VIX3M",
+     "tenor_days": 93.0,
+     "robust_sd": 0.06733946431220911,
+     "sd": 0.09656971030821895,
+     "share_zero": 0.0009033423667570009,
+     "lag1_autocorr": -0.21951931672646685,
+     "rough_fit_sd": 0.06730615303316338,
+     "long_fit_sd": 0.0648036616147965,
+     "tspl_fit_sd": 0.06730615303316338,
+     "exp_fit_sd": 0.08586744143636701,
+     "rough_lag1_model": -0.10864033462621574,
+     "long_lag1_model": -0.10864033462621574
+    },
+    {
+     "index": "VIX6M",
+     "tenor_days": 184.0,
+     "robust_sd": 0.04757802021637496,
+     "sd": 0.06874907867417583,
+     "share_zero": 0.0027100271002710027,
+     "lag1_autocorr": -0.1913489645382486,
+     "rough_fit_sd": 0.0502364426802761,
+     "long_fit_sd": 0.04836861543074178,
+     "tspl_fit_sd": 0.0502364426802761,
+     "exp_fit_sd": 0.04877622660400005,
+     "rough_lag1_model": -0.08167910238224602,
+     "long_lag1_model": -0.08167910238224602
+    },
+    {
+     "index": "VIX1Y",
+     "tenor_days": 365.0,
+     "robust_sd": 0.03280761199999412,
+     "sd": 0.045401649068727866,
+     "share_zero": 0.004516711833785004,
+     "lag1_autocorr": -0.19186226675575288,
+     "rough_fit_sd": 0.03703735651882437,
+     "long_fit_sd": 0.03566028083301472,
+     "tspl_fit_sd": 0.03703735651882437,
+     "exp_fit_sd": 0.02498783486239268,
+     "rough_lag1_model": -0.060581603023872735,
+     "long_lag1_model": -0.060581603023872735
+    }
+   ],
+   "local_slopes": [
+    {
+     "from": "VIX1D",
+     "to": "VIX9D",
+     "empirical": -0.2200715045280172,
+     "rough_long_fit": -0.24684171855101955
+    },
+    {
+     "from": "VIX9D",
+     "to": "VIX",
+     "empirical": -0.41190512390609635,
+     "rough_long_fit": -0.34412460875683043
+    },
+    {
+     "from": "VIX",
+     "to": "VIX3M",
+     "empirical": -0.41884050137001994,
+     "rough_long_fit": -0.3984335283390109
+    },
+    {
+     "from": "VIX3M",
+     "to": "VIX6M",
+     "empirical": -0.5090973210600098,
+     "rough_long_fit": -0.4286903122706625
+    },
+    {
+     "from": "VIX6M",
+     "to": "VIX1Y",
+     "empirical": -0.5426732461825073,
+     "rough_long_fit": -0.4450084150306205
+    }
+   ],
+   "fit": {
+    "rough_H": 0.01,
+    "rough_level": -1.9713246638015283,
+    "rough_sse": 0.031432903258234605,
+    "tspl_H": 0.01,
+    "tspl_eps": 0.0,
+    "tspl_level": -1.9713246638015283,
+    "tspl_sse": 0.031432903258234605,
+    "exp_kappa": 0.0223872113856834,
+    "exp_level": -2.522740525285144,
+    "exp_sse": 0.36298609552567235,
+    "long_H": 0.01,
+    "long_level": -2.0092142150515455,
+    "long_sse": 0.012475579802760244
+   },
+   "log_ratio_observed_over_rough_extrapolation": {
+    "1": 0.08425856765410666,
+    "9": 0.14307873984599814
+   },
+   "bootstrap": {
+    "long_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.01
+    },
+    "rough_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.01
+    },
+    "tspl_eps": {
+     "p05": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "sse_exp_minus_rough": {
+     "p05": 0.2137790938976114,
+     "p50": 0.3207457905899797,
+     "p95": 0.41891267010468947
+    },
+    "log_ratio_1d": {
+     "p05": -0.010245219830374352,
+     "p50": 0.11201824420769557,
+     "p95": 0.2181430028035379
+    },
+    "log_ratio_9d": {
+     "p05": 0.046717070851608186,
+     "p50": 0.14840588996922163,
+     "p95": 0.24645370767585748
+    },
+    "share_tspl_eps_positive": 0.008,
+    "reps": 1000,
+    "block": 20
+   }
+  },
+  "A_daily_live": {
+   "id": "A_daily_live",
+   "names": [
+    "VIX1D",
+    "VIX9D",
+    "VIX",
+    "VIX3M",
+    "VIX6M",
+    "VIX1Y"
+   ],
+   "tenors_days": [
+    1.0,
+    9.0,
+    30.0,
+    93.0,
+    184.0,
+    365.0
+   ],
+   "step_days": 1,
+   "pairs": 714,
+   "first_day": "2023-04-24",
+   "last_day": "2026-12-17",
+   "per_tenor": [
+    {
+     "index": "VIX1D",
+     "tenor_days": 1.0,
+     "robust_sd": 0.2219112171019517,
+     "sd": 0.2483507139072836,
+     "share_zero": 0.0014005602240896359,
+     "lag1_autocorr": -0.3353617784265044,
+     "rough_fit_sd": 0.19171597576706903,
+     "long_fit_sd": 0.18474929785622515,
+     "tspl_fit_sd": 0.19171597576706903,
+     "exp_fit_sd": 0.13689654495860934,
+     "rough_lag1_model": -0.25783384823690103,
+     "long_lag1_model": -0.25783384823690103
+    },
+    {
+     "index": "VIX9D",
+     "tenor_days": 9.0,
+     "robust_sd": 0.08798587984548119,
+     "sd": 0.12445629790185343,
+     "share_zero": 0.0056022408963585435,
+     "lag1_autocorr": -0.12197426747137952,
+     "rough_fit_sd": 0.08782777915651205,
+     "long_fit_sd": 0.08463624623099546,
+     "tspl_fit_sd": 0.08782777915651205,
+     "exp_fit_sd": 0.11834385999014069,
+     "rough_lag1_model": -0.12691610001499637,
+     "long_lag1_model": -0.12691610001499637
+    },
+    {
+     "index": "VIX",
+     "tenor_days": 30.0,
+     "robust_sd": 0.05508110129976619,
+     "sd": 0.08100768101832673,
+     "share_zero": 0.004201680672268907,
+     "lag1_autocorr": -0.08258504924205678,
+     "rough_fit_sd": 0.05267658360309379,
+     "long_fit_sd": 0.05076239366697564,
+     "tspl_fit_sd": 0.05267658360309379,
+     "exp_fit_sd": 0.0836484128961142,
+     "rough_lag1_model": -0.07716882107404294,
+     "long_lag1_model": -0.07716882107404294
+    },
+    {
+     "index": "VIX3M",
+     "tenor_days": 93.0,
+     "robust_sd": 0.032228196756822834,
+     "sd": 0.05012324413587123,
+     "share_zero": 0.00980392156862745,
+     "lag1_autocorr": -0.07447970077445219,
+     "rough_fit_sd": 0.03160455116943506,
+     "long_fit_sd": 0.030456088045100815,
+     "tspl_fit_sd": 0.03160455116943506,
+     "exp_fit_sd": 0.038695873850080574,
+     "rough_lag1_model": -0.046719884732443984,
+     "long_lag1_model": -0.046719884732443984
+    },
+    {
+     "index": "VIX6M",
+     "tenor_days": 184.0,
+     "robust_sd": 0.021267625495318156,
+     "sd": 0.03521071861394639,
+     "share_zero": 0.0056022408963585435,
+     "lag1_autocorr": -0.08422714785096302,
+     "rough_fit_sd": 0.02301195147928841,
+     "long_fit_sd": 0.022175730849188446,
+     "tspl_fit_sd": 0.02301195147928841,
+     "exp_fit_sd": 0.020150188443364952,
+     "rough_lag1_model": -0.034151585145083305,
+     "long_lag1_model": -0.034151585145083305
+    },
+    {
+     "index": "VIX1Y",
+     "tenor_days": 365.0,
+     "robust_sd": 0.014575538897633999,
+     "sd": 0.02426681379471948,
+     "share_zero": 0.01680672268907563,
+     "lag1_autocorr": -0.16037277180294923,
+     "rough_fit_sd": 0.016655727245785273,
+     "long_fit_sd": 0.016050482499602867,
+     "tspl_fit_sd": 0.016655727245785273,
+     "exp_fit_sd": 0.010167982482028739,
+     "rough_lag1_model": -0.02477843030714395,
+     "long_lag1_model": -0.02477843030714395
+    }
+   ],
+   "local_slopes": [
+    {
+     "from": "VIX1D",
+     "to": "VIX9D",
+     "empirical": -0.4210316246948005,
+     "rough_long_fit": -0.3552832742096097
+    },
+    {
+     "from": "VIX9D",
+     "to": "VIX",
+     "empirical": -0.3890201468087923,
+     "rough_long_fit": -0.4245999720032935
+    },
+    {
+     "from": "VIX",
+     "to": "VIX3M",
+     "empirical": -0.4737174499838217,
+     "rough_long_fit": -0.4515369762301061
+    },
+    {
+     "from": "VIX3M",
+     "to": "VIX6M",
+     "empirical": -0.6091655684259047,
+     "rough_long_fit": -0.46500155509380675
+    },
+    {
+     "from": "VIX6M",
+     "to": "VIX1Y",
+     "empirical": -0.5516240373364578,
+     "rough_long_fit": -0.4719382464620408
+    }
+   ],
+   "fit": {
+    "rough_H": 0.01,
+    "rough_level": -1.8463921482892458,
+    "rough_sse": 0.04778198524903879,
+    "tspl_H": 0.01,
+    "tspl_eps": 0.0,
+    "tspl_level": -1.8463921482892458,
+    "tspl_sse": 0.04778198524903879,
+    "exp_kappa": 0.03758374042884443,
+    "exp_level": -1.9604302619438438,
+    "exp_sse": 0.6618077203170751,
+    "long_H": 0.01,
+    "long_level": -1.8834073728897063,
+    "long_sse": 0.020905555033483323
+   },
+   "log_ratio_observed_over_rough_extrapolation": {
+    "1": 0.1832776196040696,
+    "9": 0.03881372799869276
+   },
+   "bootstrap": {
+    "long_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.01
+    },
+    "rough_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.01
+    },
+    "tspl_eps": {
+     "p05": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    },
+    "sse_exp_minus_rough": {
+     "p05": 0.46875490595529623,
+     "p50": 0.621318158169401,
+     "p95": 0.7819982758266422
+    },
+    "log_ratio_1d": {
+     "p05": 0.06962428686395582,
+     "p50": 0.197773429454395,
+     "p95": 0.32289649124435965
+    },
+    "log_ratio_9d": {
+     "p05": -0.048653524575784264,
+     "p50": 0.05377154377541904,
+     "p95": 0.15785001257042708
+    },
+    "share_tspl_eps_positive": 0.0,
+    "reps": 1000,
+    "block": 20
+   }
+  },
+  "B_daily_2011": {
+   "id": "B_daily_2011",
+   "names": [
+    "VIX9D",
+    "VIX",
+    "VIX3M",
+    "VIX6M",
+    "VIX1Y"
+   ],
+   "tenors_days": [
+    9.0,
+    30.0,
+    93.0,
+    184.0,
+    365.0
+   ],
+   "step_days": 1,
+   "pairs": 3139,
+   "first_day": "2011-01-04",
+   "last_day": "2026-12-17",
+   "per_tenor": [
+    {
+     "index": "VIX9D",
+     "tenor_days": 9.0,
+     "robust_sd": 0.08767680242909592,
+     "sd": 0.11806205325157515,
+     "share_zero": 0.00414144632048423,
+     "lag1_autocorr": -0.09501126540540113,
+     "rough_fit_sd": 0.08985191317329579,
+     "long_fit_sd": 0.09040407049583078,
+     "tspl_fit_sd": 0.08985191317329579,
+     "exp_fit_sd": 0.07273753057637868,
+     "rough_lag1_model": -0.12691610001499637,
+     "long_lag1_model": -0.12691610001499637
+    },
+    {
+     "index": "VIX",
+     "tenor_days": 30.0,
+     "robust_sd": 0.05602616533350947,
+     "sd": 0.07571550573968201,
+     "share_zero": 0.004778591908251036,
+     "lag1_autocorr": -0.06714273697571144,
+     "rough_fit_sd": 0.05389060114723508,
+     "long_fit_sd": 0.05422176927697616,
+     "tspl_fit_sd": 0.05389060114723508,
+     "exp_fit_sd": 0.062115650555577,
+     "rough_lag1_model": -0.07716882107404294,
+     "long_lag1_model": -0.07716882107404294
+    },
+    {
+     "index": "VIX3M",
+     "tenor_days": 93.0,
+     "robust_sd": 0.03386856486795898,
+     "sd": 0.047052402530598246,
+     "share_zero": 0.008920038228735267,
+     "lag1_autocorr": -0.07668330012644514,
+     "rough_fit_sd": 0.032332929453864144,
+     "long_fit_sd": 0.03253162153649711,
+     "tspl_fit_sd": 0.032332929453864144,
+     "exp_fit_sd": 0.040824904435868725,
+     "rough_lag1_model": -0.046719884732443984,
+     "long_lag1_model": -0.046719884732443984
+    },
+    {
+     "index": "VIX6M",
+     "tenor_days": 184.0,
+     "robust_sd": 0.022933798618366752,
+     "sd": 0.033454248889843156,
+     "share_zero": 0.007645747053201656,
+     "lag1_autocorr": -0.06988314782133696,
+     "rough_fit_sd": 0.023542299328558284,
+     "long_fit_sd": 0.023686971294958187,
+     "tspl_fit_sd": 0.023542299328558284,
+     "exp_fit_sd": 0.025314769315713515,
+     "rough_lag1_model": -0.034151585145083305,
+     "long_lag1_model": -0.034151585145083305
+    },
+    {
+     "index": "VIX1Y",
+     "tenor_days": 365.0,
+     "robust_sd": 0.01646057213577883,
+     "sd": 0.024191913766372503,
+     "share_zero": 0.011468620579802484,
+     "lag1_autocorr": -0.11916196566883595,
+     "rough_fit_sd": 0.017039585569612253,
+     "long_fit_sd": 0.017144297106773145,
+     "tspl_fit_sd": 0.017039585569612253,
+     "exp_fit_sd": 0.01345038063969707,
+     "rough_lag1_model": -0.02477843030714395,
+     "long_lag1_model": -0.02477843030714395
+    }
+   ],
+   "local_slopes": [
+    {
+     "from": "VIX9D",
+     "to": "VIX",
+     "empirical": -0.3719673173410064,
+     "rough_long_fit": -0.4245999720032935
+    },
+    {
+     "from": "VIX",
+     "to": "VIX3M",
+     "empirical": -0.44487412604535537,
+     "rough_long_fit": -0.4515369762301061
+    },
+    {
+     "from": "VIX3M",
+     "to": "VIX6M",
+     "empirical": -0.5713833044039717,
+     "rough_long_fit": -0.46500155509380675
+    },
+    {
+     "from": "VIX6M",
+     "to": "VIX1Y",
+     "empirical": -0.4841786646161446,
+     "rough_long_fit": -0.4719382464620408
+    }
+   ],
+   "fit": {
+    "rough_H": 0.01,
+    "rough_level": -1.8236070842211578,
+    "rough_sse": 0.006144827349047009,
+    "tspl_H": 0.01,
+    "tspl_eps": 0.0,
+    "tspl_level": -1.8236070842211578,
+    "tspl_sse": 0.006144827349047009,
+    "exp_kappa": 0.01584893192461114,
+    "exp_level": -2.546468213054288,
+    "exp_sse": 0.13098104747912448,
+    "long_H": 0.01,
+    "long_level": -1.8174806962002144,
+    "long_sse": 0.00539417474538379
+   },
+   "log_ratio_observed_over_rough_extrapolation": {
+    "9": -0.030631940104717814
+   },
+   "bootstrap": {
+    "long_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.01
+    },
+    "rough_H": {
+     "p05": 0.01,
+     "p50": 0.01,
+     "p95": 0.02
+    },
+    "tspl_eps": {
+     "p05": 0.0,
+     "p50": 0.0,
+     "p95": 0.25
+    },
+    "sse_exp_minus_rough": {
+     "p05": 0.10719929382290197,
+     "p50": 0.12826797474556417,
+     "p95": 0.15039664548032897
+    },
+    "log_ratio_9d": {
+     "p05": -0.07152475155869814,
+     "p50": -0.027651184731930734,
+     "p95": 0.016455030922669523
+    },
+    "share_tspl_eps_positive": 0.196,
+    "reps": 1000,
+    "block": 20
+   }
+  }
+ },
+ "predictions": {
+  "P1_robust_sd_strictly_falls_with_tenor": true,
+  "P2_long_H_in_0.02_0.30": false,
+  "P3_1d_below_rough_extrapolation": false,
+  "P4_tspl_eps_positive": false,
+  "P5_rough_beats_exponential": true,
+  "P6_negative_lag1_VIX1D_VIX9D": true,
+  "P7_B_rough_H_within_0.10_of_A_long_H": true,
+  "P8_same_side_noFOMC_and_weekly": true
+ },
+ "verdict": "power law holds down to one day",
+ "seconds": 54.4
+}
